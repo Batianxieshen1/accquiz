@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#4f46e5">
 <title>会计学原理 · 期末刷题</title>
+<script>
+(function(){try{var k='accquiz_v1';var o=JSON.parse(localStorage.getItem(k)||'{}')||{};var t=((o.cfg||{}).theme)||'auto';var d=t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme', d?'dark':'light');}catch(e){}})();
+</script>
 <style>
 :root{
   --brand:#4f46e5; --brand2:#7c6cf6; --brand-ink:#3730a3; --brand-soft:#eef0ff; --brand-soft2:#e1e5ff;
@@ -276,6 +279,62 @@ details.bq{border-color:var(--line)}
 .exbar{background:rgba(246,247,251,.92);top:104px}
 @media (max-width:860px){ .exbar{top:54px} .top-in{padding:10px 14px 0} .tabs{display:none} }
 
+/* ================= 2026-12-30 · 夜间模式 ================= */
+html[data-theme="dark"]{
+  --bg:#0d1017; --card:#171b26; --fg:#e9ecf5; --fg2:#b5bdd2; --muted:#7d879e;
+  --line:#262c3d; --line2:#1d2231; --track:#262c3d;
+  --brand:#8b93ff; --brand2:#7a86f5; --brand-ink:#c3c8ff; --brand-soft:#1e2340; --brand-soft2:#262c52;
+  --ok:#3ecf8e; --ok-soft:#12301f; --bad:#ff7a72; --bad-soft:#3a1c1f; --warn:#e0b34a; --warn-soft:#332a12;
+  --sh1:0 1px 2px rgba(0,0,0,.3),0 2px 10px -4px rgba(0,0,0,.45);
+  --sh2:0 18px 40px -24px rgba(0,0,0,.7);
+}
+html[data-theme="dark"] body{background:
+  radial-gradient(900px 420px at 106% -8%,rgba(80,70,200,.20) 0,transparent 58%),
+  radial-gradient(760px 380px at -8% 0,rgba(20,80,140,.18) 0,transparent 55%),var(--bg)}
+html[data-theme="dark"] .top{background:rgba(15,18,26,.86);border-bottom-color:var(--line)}
+html[data-theme="dark"] .iconbtn{background:#222839;color:var(--fg2)}
+html[data-theme="dark"] .tabs a:hover{background:#1c2233}
+html[data-theme="dark"] .hero{background:linear-gradient(135deg,#1b2144 0%,#241f45 48%,#152a3c 100%);border-color:#2b3160}
+html[data-theme="dark"] .hero::after{background:radial-gradient(circle,rgba(124,108,246,.28),transparent 66%)}
+html[data-theme="dark"] .hero h2{color:#eef0ff}
+html[data-theme="dark"] .hero-kicker{color:#98a0d8}
+html[data-theme="dark"] .hero .hstats b{color:#cfd3ff}
+html[data-theme="dark"] .hero .hstats .hsub{color:#8a92c8}
+html[data-theme="dark"] .hero .hstats .hlbl{color:#9aa3c8}
+html[data-theme="dark"] .hero .btn.ghost{background:rgba(255,255,255,.07);border-color:#3a4270;color:#d3d8f6}
+html[data-theme="dark"] .hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#7c83ff}
+html[data-theme="dark"] .btn.ghost{background:var(--card);color:var(--fg2);border-color:var(--line)}
+html[data-theme="dark"] .btn.danger{background:var(--card)}
+html[data-theme="dark"] .chip{background:var(--card);border-color:var(--line)}
+html[data-theme="dark"] .chip.on{background:var(--brand);border-color:var(--brand);color:#12142a}
+html[data-theme="dark"] .chip.on .n{color:rgba(18,20,42,.7)}
+html[data-theme="dark"] .seg{background:#1d2232}
+html[data-theme="dark"] .seg button.on{background:#2a3048;color:#c3c8ff}
+html[data-theme="dark"] .opt{background:var(--card);border-color:#272d40}
+html[data-theme="dark"] .opt:hover{background:#1c2233;border-color:#3e4780}
+html[data-theme="dark"] .zh{background:#151a29}
+html[data-theme="dark"] .pair{background:#151a29}
+html[data-theme="dark"] .sgrid button{background:var(--card)}
+html[data-theme="dark"] .ring span{background:var(--card)}
+html[data-theme="dark"] .exbar{background:rgba(13,16,23,.9)}
+html[data-theme="dark"] input[type=text],html[data-theme="dark"] select{background:var(--card)}
+html[data-theme="dark"] details.bq{background:var(--card)}
+html[data-theme="dark"] .drawer{background:var(--card)}
+html[data-theme="dark"] .dhead .iconbtn{background:#222839}
+html[data-theme="dark"] .mbox{background:var(--card)}
+html[data-theme="dark"] .chcard .kid{background:color-mix(in srgb,var(--tc) 22%,#161925);color:color-mix(in srgb,var(--tc) 60%,#fff)}
+html[data-theme="dark"] .chcard:hover{border-color:#3a4270}
+html[data-theme="dark"] .toast{background:#e8eaf2;color:#101322}
+html[data-theme="dark"] .mnav{background:rgba(16,19,28,.94);border-top-color:var(--line)}
+html[data-theme="dark"] .modal,html[data-theme="dark"] .scrim{background:rgba(0,0,0,.55)}
+html[data-theme="dark"] .fab{box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
+
+html[data-theme="dark"] .opt.sel{background:var(--brand-soft)}
+html[data-theme="dark"] .opt.ok{background:var(--ok-soft)}
+html[data-theme="dark"] .opt.bad{background:var(--bad-soft)}
+html[data-theme="dark"] .sgrid button.ok{background:var(--ok-soft)}
+html[data-theme="dark"] .sgrid button.bad{background:var(--bad-soft)}
+html[data-theme="dark"] .sgrid button.cur{background:var(--brand);color:#fff}
 </style>
 </head>
 <body>
@@ -289,6 +348,7 @@ details.bq{border-color:var(--line)}
           <p>Practice Questions · Lecture 01–09 · 435 题</p>
         </div>
       </div>
+      <div class="top-actions"><button class="iconbtn" id="themeBtn" title="切换深浅色" aria-label="切换深浅色" onclick="toggleTheme()"></button></div>
     </div>
     <nav class="tabs" id="tabs"></nav>
   </div>
@@ -304,6 +364,8 @@ details.bq{border-color:var(--line)}
 <script>
 /* ================= icons ================= */
 const ICON = {
+  sun:'<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>',
+  moon:'<path d="M20.2 14.3A8.4 8.4 0 1 1 9.7 3.8a6.6 6.6 0 0 0 10.5 10.5z"/>',
   zap:'<path d="M13.2 3 5.5 13.5h5.6L9.8 21l8-10.8h-5.8z"/>',
   book:'<path d="M4.5 5.2A2.2 2.2 0 0 1 6.7 3h12.8v14.5H6.7a2.2 2.2 0 0 0-2.2 2.2z"/><path d="M4.5 19.7a2.2 2.2 0 0 0 2.2 2.3h12.8v-4.5"/>',
   home:'<path d="M3.5 10.6 12 3.6l8.5 7"/><path d="M5.5 9.2V20h13V9.2"/><path d="M9.8 20v-5.6h4.4V20"/>',
@@ -335,6 +397,21 @@ const TCOLOR2 = {L01:'#8b5cf6',L02:'#22d3ee',L03:'#f472b6',L04:'#34d399',L05:'#a
 const SKEY = 'accquiz_v1';
 let DB = (() => { try { const o = JSON.parse(localStorage.getItem(SKEY) || '{}'); return { rec: o.rec || {}, wrong: o.wrong || {}, cfg: o.cfg || {} }; } catch (e) { return { rec: {}, wrong: {}, cfg: {} }; } })();
 const save = () => localStorage.setItem(SKEY, JSON.stringify(DB));
+function applyTheme(){
+  const pref = (DB.cfg && DB.cfg.theme) || 'auto';
+  const dark = pref === 'dark' || (pref === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  const b = document.getElementById('themeBtn');
+  if (b) b.innerHTML = ico(dark ? 'sun' : 'moon', 17);
+  const m = document.querySelector('meta[name=theme-color]');
+  if (m) m.setAttribute('content', dark ? '#0d1017' : '#4f46e5');
+}
+function toggleTheme(){
+  const dark = document.documentElement.dataset.theme === 'dark';
+  DB.cfg.theme = dark ? 'light' : 'dark';
+  save();
+  applyTheme();
+}
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const doneOf = id => { const r = DB.rec[id]; return !!(r && r.n > 0); };
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -1611,6 +1688,7 @@ function render() {
 }
 document.getElementById('sheetFab').onclick = openSheet;
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+applyTheme();
 render();
 </script>
 </body>
